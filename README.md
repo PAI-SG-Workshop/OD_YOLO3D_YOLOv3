@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_yolo3d_yolov3)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_YOLO3D_YOLOv3
 
 **YOLOv3 - YOLO3D track - training and test evaluation**
